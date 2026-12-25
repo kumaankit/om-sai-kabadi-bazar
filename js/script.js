@@ -230,6 +230,6 @@ document.getElementById("language-toggle").addEventListener("click", () => {
   setLanguage(currentLanguage === "en" ? "hi" : "en");
 });
 document.getElementById("current-year").textContent = String(new Date().getFullYear());
-renderRates();
+setLanguage("hi");
 initPickupForm();
 initNavigation();
