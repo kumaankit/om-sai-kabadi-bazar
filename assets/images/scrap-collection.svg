@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="title desc">
+  <title id="title">Doorstep scrap collection</title>
+  <desc id="desc">A friendly scrap collector stands beside a small collection vehicle and sorted recyclable materials.</desc>
+  <defs>
+    <linearGradient id="van" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#22a052"/>
+      <stop offset="1" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#52b96e"/>
+      <stop offset="1" stop-color="#15803d"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="337" cy="460" rx="280" ry="25" fill="#d2ead8"/>
+  <circle cx="500" cy="115" r="54" fill="#fff" opacity=".8"/>
+  <path d="M458 113c15-31 34-34 51-7 18-21 38-15 44 14-24 8-57 12-95-7Z" fill="#dcfce7"/>
+  <path d="M82 372h480v74H82z" fill="#cae8d1"/>
+  <path d="M92 375h458" stroke="#a9d8b5" stroke-width="4" stroke-linecap="round"/>
+  <!-- Collection vehicle -->
+  <path d="M322 261h186c10 0 18 8 18 18v100H312V271c0-6 4-10 10-10Z" fill="url(#van)"/>
+  <path d="M416 276h75v59h-75z" fill="#ebfff0"/>
+  <path d="M425 285h58v42h-58z" fill="#b8e4c4"/>
+  <path d="M312 292h85v43h-85z" fill="#f3fff5"/>
+  <path d="M324 303h58v8h-58zM324 319h45v5h-45z" fill="#9acfa7"/>
+  <path d="M314 344h203v11H314z" fill="#0f4726"/>
+  <circle cx="365" cy="375" r="27" fill="#253b2d"/>
+  <circle cx="365" cy="375" r="12" fill="#dbe9de"/>
+  <circle cx="475" cy="375" r="27" fill="#253b2d"/>
+  <circle cx="475" cy="375" r="12" fill="#dbe9de"/>
+  <path d="M326 271h57v14h-57z" fill="#15803d"/>
+  <path d="m351 280 9-5 9 5-9 5Z" fill="#b6f0c4"/>
+  <!-- Sorted recyclables -->
+  <path d="m112 365 13-65h60l14 65Z" fill="#f1c96a"/>
+  <path d="m121 302 4-17h59l5 17Z" fill="#eab84d"/>
+  <path d="M130 313h44v42h-44z" fill="#fff7dc"/>
+  <path d="M138 323h29M138 331h29M138 339h24" stroke="#d3a53f" stroke-width="3" stroke-linecap="round"/>
+  <path d="m196 364 10-54h50l11 54Z" fill="#96c6a0"/>
+  <path d="m203 311 9-22h39l9 22Z" fill="#7daf87"/>
+  <path d="M214 319h31v7h-31zM214 332h26v6h-26z" fill="#e8f7eb"/>
+  <path d="M267 364c-4-21 2-37 18-45l8-21 9 3-4 18c15 15 16 31 12 45Z" fill="#c9844a"/>
+  <path d="m288 298 4-26 13-1 1 31Z" fill="#b56c3b"/>
+  <path d="m285 276 10-14 12 2-2 12Z" fill="#e3a15e"/>
+  <path d="M300 320c16-8 22-18 25-32l8 3c-1 20-8 34-23 45Z" fill="#c9844a"/>
+  <!-- Collector -->
+  <path d="M227 348c-1-40 5-80 17-106l49 1c15 30 20 64 20 105Z" fill="url(#shirt)"/>
+  <path d="M241 250c10 12 31 14 48 0l8 18c-18 16-49 14-64-1Z" fill="#f0c9a0"/>
+  <path d="M248 350h21l-5 68h-21Z" fill="#244d36"/>
+  <path d="M274 350h20l15 68h-22Z" fill="#244d36"/>
+  <path d="M242 414h27l4 14h-39c-5 0-5-7 0-10Z" fill="#24392d"/>
+  <path d="M285 414h22l12 10c4 4 0 8-6 8h-29Z" fill="#24392d"/>
+  <path d="M246 254c-4 26-9 52-22 75l-17-8c4-28 7-51 18-70Z" fill="#168342"/>
+  <path d="m211 319-17 16c-7 7-4 14 4 13l25-20Z" fill="#f0c9a0"/>
+  <path d="M242 200c-2-26 12-43 34-43 22 0 34 15 32 39l-2 23c-2 17-14 29-31 29-17 0-29-12-31-29Z" fill="#f0c9a0"/>
+  <path d="M239 201c-8-28 8-51 34-53 24-2 42 13 40 38-9-3-15-8-20-17-9 15-27 21-54 21Z" fill="#3c2c24"/>
+  <path d="M253 211c4-3 9-3 13 0M281 211c4-3 9-3 13 0" fill="none" stroke="#45352c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M266 229c7 5 14 5 21 0" fill="none" stroke="#a65243" stroke-width="3" stroke-linecap="round"/>
+  <path d="M255 249h36l6 19c-10 10-36 11-49 0Z" fill="#f7fbf8"/>
+  <path d="M272 264h7v85h-7z" fill="#dcfce7" opacity=".9"/>
+  <circle cx="275" cy="282" r="4" fill="#f6c95d"/>
+  <!-- Recycling marks and small plants -->
+  <circle cx="117" cy="244" r="23" fill="#dcfce7"/>
+  <path d="M109 248c5-15 17-17 23-5-8 0-13 3-16 9 8-3 15 0 17 7-11-3-19-1-24 5-4-6-4-11 0-16Z" fill="#15803d"/>
+  <path d="M567 361c3-18 2-30-5-42M563 344c-13-10-19-7-21 4 10-1 16 2 21 10M563 331c10-11 17-8 18 2-8 1-13 5-17 12" fill="none" stroke="#55a86a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M549 363h32" stroke="#7ab686" stroke-width="4" stroke-linecap="round"/>
+</svg>
